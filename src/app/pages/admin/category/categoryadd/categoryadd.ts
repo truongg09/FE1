@@ -16,10 +16,6 @@ import { Router } from '@angular/router';
 export class Categoryadd {
   categoryform = new FormGroup({
     name: new FormControl('', Validators.required),
-    image: new FormControl(''),
-    price: new FormControl(0, [Validators.required, Validators.min(1000)]),
-    description: new FormControl(''),
-    
   })
   http = inject(HttpClient)
   message = inject(NzMessageService)

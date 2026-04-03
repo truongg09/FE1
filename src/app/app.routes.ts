@@ -4,13 +4,13 @@ import { Adminlayout } from './layout/adminlayout/adminlayout';
 import { Homepage } from './pages/homepage/homepage';
 import { Category } from './pages/category/category';
 import { Detail } from './pages/detail/detail';
-import { Products } from './pages/admin/product/products/products';
-import { Productadd } from './pages/admin/product/productadd/productadd';
-import { Productedit } from './pages/admin/product/productedit/productedit';
 import { Cart } from './pages/cart/cart';
 import { Categories } from './pages/admin/category/categories/categories';
 import { Categoryadd } from './pages/admin/category/categoryadd/categoryadd';
 import { Categoryedit } from './pages/admin/category/categoryedit/categoryedit';
+import { Products } from './pages/admin/products/products';
+import { Productadd } from './pages/admin/productadd/productadd';
+import { Productedit } from './pages/admin/productedit/productedit';
 
 export const routes: Routes = [
     {path:'',component:Clientlayout,children:[

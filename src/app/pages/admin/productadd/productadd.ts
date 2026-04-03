@@ -6,8 +6,8 @@ import { NzButtonModule } from 'ng-zorro-antd/button';
 import { HttpClient } from '@angular/common/http';
 import { NzMessageService } from 'ng-zorro-antd/message';
 import { Router } from '@angular/router';
-import { ICategory } from '../../../../interface/category';
 import { NzSelectModule } from 'ng-zorro-antd/select';
+import { ICategory } from '../../../interface/category';
 
 @Component({
   selector: 'app-productadd',
@@ -18,11 +18,10 @@ import { NzSelectModule } from 'ng-zorro-antd/select';
 export class Productadd {
   productform = new FormGroup({
     name: new FormControl('', Validators.required),
-    image: new FormControl(''),
+    image: new FormControl('', Validators.required),
     price: new FormControl(0, [Validators.required, Validators.min(1000)]),
-    description: new FormControl(''),
+    description: new FormControl('',Validators.required),
     category: new FormControl('', Validators.required),
-    
   })
   http = inject(HttpClient)
   message = inject(NzMessageService)

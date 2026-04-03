@@ -1,5 +1,5 @@
 import { ChangeDetectorRef, Component, inject } from '@angular/core';
-import { ActivatedRoute } from '@angular/router';
+import { ActivatedRoute, RouterLink } from '@angular/router';
 import { NzTableModule } from 'ng-zorro-antd/table';
 import { NzButtonModule } from 'ng-zorro-antd/button';
 import { NzPopconfirmModule } from 'ng-zorro-antd/popconfirm';
@@ -9,7 +9,7 @@ import { ICategory } from '../../../../interface/category';
 
 @Component({
   selector: 'app-categories',
-  imports: [NzTableModule,NzButtonModule,NzPopconfirmModule],
+  imports: [NzTableModule,NzButtonModule,NzPopconfirmModule,RouterLink],
   templateUrl: './categories.html',
   styleUrl: './categories.css',
 })
@@ -34,7 +34,7 @@ export class Categories {
     this.http.delete(`http://localhost:3000/categories/${id}`).subscribe({
       next: ()=>{
         this.message.success("Xóa thành công!")
-        this.category = this.category.filter(item=>item,id!=id)
+        this.category = this.category.filter(item=>item.id!=id)
         this.changdt.markForCheck()
       },
       error:()=>{

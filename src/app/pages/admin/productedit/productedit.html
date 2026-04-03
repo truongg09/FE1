@@ -1,4 +1,4 @@
-<h1>Thêm mới sản phẩm</h1>
+<h1>Sửa sản phẩm</h1>
 <form nz-form [formGroup]="productform" class="login-form" (ngSubmit)="onSubmit()">
     <nz-form-item>
       <nz-form-control nzErrorTip="Tên sản phẩm không được để trống!">
@@ -9,7 +9,7 @@
     </nz-form-item>
 
     <nz-form-item>
-      <nz-form-control>
+      <nz-form-control nzErrorTip="Vui lòng nhập link ảnh!">
         <nz-input-wrapper>
           <input type="text" nz-input formControlName="image" placeholder="Link ảnh" />
         </nz-input-wrapper>
@@ -32,14 +32,16 @@
     </nz-form-item>
 
     <nz-form-item>
-      <nz-select formControlName="categoryId" nzPlaceHolder="Chọn danh mục">
-        @for (cate of category; track cate.id) {
-          <nz-option 
-            [nzValue]="cate.id"
-            [nzLabel]="cate.name">
-          </nz-option>
-        }
-      </nz-select>
+      <nz-form-control nzErrorTip="Vui lòng chọn 1 danh mục!">
+        <nz-select formControlName="category" nzPlaceHolder="Chọn danh mục">
+          @for (cate of category; track cate.id) {
+            <nz-option 
+              [nzValue]="cate.id"
+              [nzLabel]="cate.name">
+            </nz-option>
+          }
+        </nz-select>
+      </nz-form-control>
     </nz-form-item>
-    <button nz-button class="login-form-button login-form-margin" nzType="primary">Thêm mới</button>
+    <button nz-button class="login-form-button login-form-margin" nzType="primary">Cập nhật</button>
 </form>
