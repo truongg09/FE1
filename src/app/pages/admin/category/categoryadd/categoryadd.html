@@ -1,0 +1,11 @@
+<h1>Thêm mới danh mục]</h1>
+<form nz-form [formGroup]="categoryform" class="login-form" (ngSubmit)="onSubmit()">
+    <nz-form-item>
+      <nz-form-control nzErrorTip="Tên danh mục không được để trống!">
+        <nz-input-wrapper>
+          <input type="text" nz-input formControlName="name" placeholder="Nhập tên danh mục" />
+        </nz-input-wrapper>
+      </nz-form-control>
+    </nz-form-item>
+    <button nz-button class="login-form-button login-form-margin" nzType="primary">Thêm mới</button>
+</form>

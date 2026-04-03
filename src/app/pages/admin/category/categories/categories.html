@@ -1,0 +1,28 @@
+<h1>Danh sách danh mục</h1>
+<nz-table #categoryTable [nzData]="category">
+  <thead>
+    <tr>
+      <th>STT</th>
+      <th>Tên danh mục</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (category of categoryTable.data; let i=$index; track category.id) {
+        <tr>
+            <td>{{i+1}}</td>
+            <td>{{category.name}}</td>
+            <td>
+                <div class="flex gap-2">
+                    <button nz-button nzType="primary">Sửa</button>
+                    <button
+                      nz-popconfirm
+                      nzPopconfirmTitle="Bạn có chắc chắn muốn xóa không?"
+                      (nzOnConfirm)="handleDelete(category.id)"
+                    nz-button nzType="primary" nzDanger>Xóa</button>
+                </div>
+            </td>
+        </tr>
+    }
+  </tbody>
+</nz-table>

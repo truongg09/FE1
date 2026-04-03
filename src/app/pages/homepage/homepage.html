@@ -1,0 +1,101 @@
+<img src="/images/banner.png" alt="" />
+<section class="bg-black py-6">
+  <div class="max-w-7xl px-20 flex justify-between items-center text-4xl !text-white">
+    <a href="#" class="!text-white hover:opacity-70 transition">VERSACE</a>
+    <a href="#" class="!text-white hover:opacity-70 transition">ZARA</a>
+    <a href="#" class="!text-white hover:opacity-70 transition">GUCCI</a>
+    <a href="#" class="!text-white !font-bold hover:opacity-70 transition">PRADA</a>
+    <a href="#" class="!text-white hover:opacity-70 transition">Calvin Klein</a>
+  </div>
+</section>
+
+<!-- Sản phẩm 1 -->
+<section class="max-w-7xl mx-auto px-17 py-16">
+  <div class="border-b pb-15">
+    <h2 class="text-4xl !text-black !font-extrabold text-center !mb-10">NEW ARRIVALS</h2>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+      @for (pro of products; track pro.id) {
+        <a href="/detail">
+          <div>
+            <img class="w-full h-80 object-cover rounded-xl hover:scale-105 transition duration-300" [src]="pro.image" />
+          </div>
+          <h3 class="!mt-3 !font-bold text-base">{{pro.name}}</h3>
+          <img class="h-4" src="/images/star4_5.svg" />
+          <p class="!mt-1.5 !text-lg !font-bold !text-black">{{pro.price | number}}</p>
+        </a>
+      }
+    </div>
+    <div class="text-center mt-8">
+      <button class="border px-18 py-2.5 rounded-full hover:bg-black hover:!text-white">
+        View All
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- Sản phẩm 2 -->
+<section class="max-w-7xl mx-auto px-17 py-16">
+  <h2 class="text-4xl !text-black !font-extrabold text-center !mb-10">TOP SELLING</h2>
+
+  <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+    @for (pro of products; track pro.id) {
+      <a href="/detail">
+        <div>
+          <img class="w-full h-80 object-cover rounded-xl hover:scale-105 transition duration-300" [src]="pro.image" />
+        </div>
+        <h3 class="!mt-3 !font-bold text-base">{{pro.name}}</h3>
+        <img class="h-4" src="/images/star4_5.svg" />
+        <p class="!mt-1.5 !text-lg !font-bold !text-black">{{pro.price}}</p>
+      </a>
+    }
+  </div>
+  <div class="text-center mt-8">
+    <button class="border px-18 py-2.5 rounded-full hover:bg-black hover:!text-white">
+      View All
+    </button>
+  </div>
+</section>
+
+<img class="px-17 mb-8 mt-10" src="/images/banner2.svg" alt="" />
+
+<section class="max-w-7xl mx-auto px-17 py-16">
+  <h2 class="text-5xl !text-black !font-extrabold !mb-13">OUR HAPPY CUSTOMERS</h2>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+    <div class="border border-gray-300 p-5 rounded-xl">
+      <img class="h-5" src="/images/star5s.svg" alt="" />
+      <h3 class="flex !text-lg !font-bold !mt-2">
+        Sarah M. <img class="ml-1.5" src="/images/nice.svg" alt="" />
+      </h3>
+      <p class="text-gray-500 text-sm mt-2">
+        "I'm blown away by the quality and style of the clothes I received from Shop.co. From casual
+        wear to elegant dresses, every piece I've bought has exceeded my expectations.”
+      </p>
+    </div>
+
+    <div class="border border-gray-300 p-5 rounded-xl">
+      <img class="h-5" src="/images/star5s.svg" alt="" />
+      <h3 class="flex !text-lg !font-bold !mt-2">
+        Alex K. <img class="ml-1.5" src="/images/nice.svg" alt="" />
+      </h3>
+      <p class="text-gray-500 text-sm mt-2">
+        "Finding clothes that align with my personal style used to be a challenge until I discovered
+        Shop.co. The range of options they offer is truly remarkable, catering to a variety of
+        tastes and occasions.”
+      </p>
+    </div>
+
+    <div class="border border-gray-300 p-5 rounded-xl">
+      <img class="h-5" src="/images/star5s.svg" alt="" />
+      <h3 class="flex !text-lg !font-bold !mt-2">
+        James L. <img class="ml-1.5" src="/images/nice.svg" alt="" />
+      </h3>
+      <p class="text-gray-500 text-sm mt-2">
+        "As someone who's always on the lookout for unique fashion pieces, I'm thrilled to have
+        stumbled upon Shop.co. The selection of clothes is not only diverse but also on-point with
+        the latest trends.”
+      </p>
+    </div>
+  </div>
+</section>

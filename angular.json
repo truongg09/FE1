@@ -3,11 +3,11 @@
   "version": 1,
   "cli": {
     "packageManager": "npm",
-    "analytics": false
+    "analytics": "c6abf0d9-3b0b-45dd-bb5d-7e81896de296"
   },
   "newProjectRoot": "projects",
   "projects": {
-    "front-end-f1": {
+    "wd20307": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -25,9 +25,7 @@
                 "input": "public"
               }
             ],
-            "styles": [
-              "src/styles.css"
-            ]
+            "styles": ["./node_modules/ng-zorro-antd/ng-zorro-antd.min.css", "src/styles.css"]
           },
           "configurations": {
             "production": {
@@ -57,10 +55,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "front-end-f1:build:production"
+              "buildTarget": "wd20307:build:production"
             },
             "development": {
-              "buildTarget": "front-end-f1:build:development"
+              "buildTarget": "wd20307:build:development"
             }
           },
           "defaultConfiguration": "development"
